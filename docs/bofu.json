@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Data center colocation, hybrid IT infrastructure, cloud and managed services",
   "you": "TierPoint",
-  "generated": "2026-11-23T18:28:05+00:00",
+  "generated": "2026-11-30T19:26:43+00:00",
   "state_updated": "2026-10-20T00:50:15+00:00",
   "repo": "nico497/TierPoint"
  },
@@ -61,8 +61,8 @@
   },
   {
    "name": "Flexential",
-   "tracked": 845,
-   "considered": 844,
+   "tracked": 847,
+   "considered": 846,
    "own_pricing": null,
    "hubs": []
   },
