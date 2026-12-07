@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Data center colocation, hybrid IT infrastructure, cloud and managed services",
   "you": "TierPoint",
-  "generated": "2026-11-30T19:26:43+00:00",
+  "generated": "2026-12-07T19:47:42+00:00",
   "state_updated": "2026-10-20T00:50:15+00:00",
   "repo": "nico497/TierPoint"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "TierPoint",
-   "tracked": 792,
-   "considered": 597,
+   "tracked": 794,
+   "considered": 690,
    "own_pricing": null,
    "hubs": []
   },
@@ -54,15 +54,15 @@
   },
   {
    "name": "Digital Realty",
-   "tracked": 1849,
-   "considered": 759,
+   "tracked": 1854,
+   "considered": 760,
    "own_pricing": null,
    "hubs": []
   },
   {
    "name": "Flexential",
-   "tracked": 847,
-   "considered": 846,
+   "tracked": 848,
+   "considered": 847,
    "own_pricing": null,
    "hubs": []
   },
@@ -75,8 +75,8 @@
   },
   {
    "name": "CoreSite",
-   "tracked": 767,
-   "considered": 632,
+   "tracked": 768,
+   "considered": 633,
    "own_pricing": null,
    "hubs": [
     "https://www.coresite.com/customer-stories"
@@ -110,8 +110,8 @@
   "Aligned Data Centers"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 174,
-  "templated pages": 2785,
+  "webinars, glossary, events and category pages": 175,
+  "templated pages": 2697,
   "translated pages": 7086
  },
  "pages": [
