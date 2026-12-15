@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Data center colocation, hybrid IT infrastructure, cloud and managed services",
   "you": "TierPoint",
-  "generated": "2026-12-07T19:47:42+00:00",
+  "generated": "2026-12-15T01:58:26+00:00",
   "state_updated": "2026-10-20T00:50:15+00:00",
   "repo": "nico497/TierPoint"
  },
@@ -40,8 +40,8 @@
  "sites": [
   {
    "name": "TierPoint",
-   "tracked": 794,
-   "considered": 690,
+   "tracked": 796,
+   "considered": 692,
    "own_pricing": null,
    "hubs": []
   },
@@ -54,8 +54,8 @@
   },
   {
    "name": "Digital Realty",
-   "tracked": 1854,
-   "considered": 760,
+   "tracked": 1860,
+   "considered": 762,
    "own_pricing": null,
    "hubs": []
   },
@@ -75,8 +75,8 @@
   },
   {
    "name": "CoreSite",
-   "tracked": 768,
-   "considered": 633,
+   "tracked": 769,
+   "considered": 634,
    "own_pricing": null,
    "hubs": [
     "https://www.coresite.com/customer-stories"
@@ -111,7 +111,7 @@
  ],
  "excluded": {
   "webinars, glossary, events and category pages": 175,
-  "templated pages": 2697,
+  "templated pages": 2701,
   "translated pages": 7086
  },
  "pages": [
@@ -742,6 +742,13 @@
    "site": "Digital Realty",
    "url": "https://www.digitalrealty.com/resources/case-studies/resources/case-studies/codero-hosting",
    "path": "/resources/case-studies/resources/case-studies/codero-hosting",
+   "type": "case",
+   "targets": []
+  },
+  {
+   "site": "Digital Realty",
+   "url": "https://www.digitalrealty.com/resources/case-studies/samsung-electronics",
+   "path": "/resources/case-studies/samsung-electronics",
    "type": "case",
    "targets": []
   },
