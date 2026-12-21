@@ -2,7 +2,7 @@
  "meta": {
   "title": "Competitor Radar",
   "niche": "Data center colocation, hybrid IT infrastructure, cloud and managed services",
-  "updated": "2026-12-15T01:55:17+00:00",
+  "updated": "2026-12-21T15:32:13+00:00",
   "window_days": 30,
   "repo": "nico497/TierPoint",
   "first_run": false,
@@ -14,7 +14,7 @@
   "analysis_stale": true,
   "per_run": 200,
   "tracking_since": "2026-10-20T00:50:15+00:00",
-  "tracking_days": 56
+  "tracking_days": 62
  },
  "types": [
   [
@@ -157,10 +157,10 @@
    "name": "TierPoint",
    "site": "https://www.tierpoint.com",
    "you": true,
-   "n": 27,
-   "site_pages": 782,
-   "n_prev": 18,
-   "refreshed": 21,
+   "n": 32,
+   "site_pages": 783,
+   "n_prev": 11,
+   "refreshed": 26,
    "mix": {
     "compare": 0,
     "howto": 1,
@@ -168,23 +168,23 @@
     "research": 0,
     "case": 0,
     "opinion": 0,
-    "news": 1,
-    "landing": 3
+    "news": 0,
+    "landing": 4
    },
    "stages": {
     "learning": 2,
     "comparing": 1,
-    "buying": 1,
-    "customers": 1
+    "buying": 2,
+    "customers": 0
    },
    "topics": [
+    "managed detection and response service",
     "unified ai-powered security platform",
     "why tierpoint data center colocation",
     "third-party security risk management",
-    "microsoft copilot hands-on workshop training",
-    "new ceo appointment announcement"
+    "microsoft copilot hands-on workshop training"
    ],
-   "unclassified": 22,
+   "unclassified": 27,
    "removed": 14,
    "removed_titles": [
     "Nutanix xi leap",
@@ -203,16 +203,16 @@
     "High density colocation brochure"
    ],
    "new": 6,
-   "updated": 21,
+   "updated": 26,
    "bulk": [],
    "programmatic": [],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://www.tierpoint.com/sitemap.xml",
-   "pages": 782,
+   "pages": 783,
    "undated": 0,
-   "new_urls": 2,
+   "new_urls": 1,
    "play": "Refreshes core service pages (DRaaS, VMware, Nutanix, public cloud) and adds a few new pieces on cost, AI and risk.",
    "aimed": "Buyers comparing managed cloud options"
   },
@@ -259,35 +259,35 @@
    "name": "Digital Realty",
    "site": "https://www.digitalrealty.com",
    "you": false,
-   "n": 83,
+   "n": 80,
    "site_pages": 1813,
-   "n_prev": 25,
-   "refreshed": 64,
+   "n_prev": 29,
+   "refreshed": 65,
    "mix": {
     "compare": 0,
-    "howto": 14,
+    "howto": 10,
     "list": 2,
     "research": 3,
     "case": 4,
-    "opinion": 20,
-    "news": 7,
-    "landing": 16
+    "opinion": 17,
+    "news": 10,
+    "landing": 17
    },
    "stages": {
-    "learning": 51,
-    "comparing": 9,
-    "buying": 5,
+    "learning": 46,
+    "comparing": 10,
+    "buying": 6,
     "customers": 1
    },
    "topics": [
-    "advanced cooling for ai hpc infrastructure",
     "it modernization capex opex hybrid cloud",
     "data center considerations it leaders",
     "modular data center design infrastructure",
-    "cloud strategy and hybrid it integration"
+    "private ai and privacy-first innovation",
+    "ai workflows training deployment"
    ],
-   "unclassified": 21,
-   "removed": 43,
+   "unclassified": 22,
+   "removed": 42,
    "removed_titles": [
     "Adventure in the clouds",
     "Seasons greetings 2024",
@@ -305,14 +305,14 @@
     "The power of it data center efficiency and disaster recovery in the cloud",
     "The impact of the mas technology risk management guidelines on data centers"
    ],
-   "new": 21,
-   "updated": 62,
+   "new": 17,
+   "updated": 63,
    "bulk": [],
    "programmatic": [
     {
      "section": "about",
      "pages": 547,
-     "new": 7
+     "new": 6
     },
     {
      "section": "data-centers",
@@ -329,9 +329,9 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.digitalrealty.com/sitemap.xml",
-   "pages": 1813,
+   "pages": 1808,
    "undated": 0,
-   "new_urls": 6,
+   "new_urls": 0,
    "play": "Frames colocation as the base for private AI, with cooling, interconnection and research to back it.",
    "aimed": "CIOs and CTOs planning AI"
   },
@@ -339,54 +339,48 @@
    "name": "Flexential",
    "site": "https://www.flexential.com",
    "you": false,
-   "n": 51,
+   "n": 36,
    "site_pages": 822,
-   "n_prev": 40,
-   "refreshed": 39,
+   "n_prev": 41,
+   "refreshed": 30,
    "mix": {
-    "compare": 4,
-    "howto": 14,
+    "compare": 2,
+    "howto": 8,
     "list": 1,
-    "research": 3,
+    "research": 4,
     "case": 0,
-    "opinion": 2,
-    "news": 4,
-    "landing": 17
+    "opinion": 1,
+    "news": 1,
+    "landing": 13
    },
    "stages": {
-    "learning": 17,
-    "comparing": 13,
-    "buying": 14,
-    "customers": 1
+    "learning": 14,
+    "comparing": 5,
+    "buying": 11,
+    "customers": 0
    },
    "topics": [
     "hybrid it infrastructure platform",
-    "reducing latency for distributed users",
     "data center colocation locations and capacity",
     "colocation resources and hybrid it infrastructure",
-    "cloud connectivity and infrastructure design patterns"
+    "cloud connectivity and infrastructure design patterns",
+    "louisville downtown data center facility"
    ],
    "unclassified": 16,
-   "removed": 26,
+   "removed": 9,
    "removed_titles": [
-    "Colocation providers guide selecting right one",
     "Flexential data center tour",
-    "Clearing cloud establishing framework solid cloud strategy",
-    "How improve business resiliency disaster recovery service draas",
-    "Rethink your data center strategy solve edge compute challenges",
     "Flexential cino discusses 3 key customer innovations",
-    "Managed services your business missing key advantage",
-    "Use workload placement optimize hybrid it",
-    "Planning hybrid it strategy today and tomorrow",
     "Bridge healthcare partners",
-    "Migrate your data center worry free",
     "8 key components application performance and reliability",
-    "How gravity3 drives next gen compute and service capability demands",
-    "451 research application reliability cloud backup draas",
-    "451 research multicloud complexity enterprises infrastructure"
+    "Disaster recovery what you need know prepare worst",
+    "Devops reference architecture",
+    "Flexanywhere platform",
+    "Flexential interconnection",
+    "High-Density Colocation"
    ],
-   "new": 12,
-   "updated": 39,
+   "new": 6,
+   "updated": 30,
    "bulk": [],
    "programmatic": [],
    "ok": true,
@@ -461,40 +455,38 @@
    "name": "CoreSite",
    "site": "https://www.coresite.com",
    "you": false,
-   "n": 14,
-   "site_pages": 768,
-   "n_prev": 12,
-   "refreshed": 8,
+   "n": 13,
+   "site_pages": 769,
+   "n_prev": 14,
+   "refreshed": 7,
    "mix": {
     "compare": 0,
-    "howto": 1,
+    "howto": 0,
     "list": 1,
     "research": 0,
     "case": 0,
     "opinion": 0,
-    "news": 1,
+    "news": 0,
     "landing": 2
    },
    "stages": {
-    "learning": 2,
+    "learning": 1,
     "comparing": 2,
     "buying": 0,
-    "customers": 1
+    "customers": 0
    },
    "topics": [
     "silicon valley colocation data centers",
     "denver colocation data center services",
-    "data center technician career progression",
-    "data center colocation explainer videos",
-    "coresite community support vision"
+    "data center colocation explainer videos"
    ],
-   "unclassified": 22,
+   "unclassified": 23,
    "removed": 1,
    "removed_titles": [
     "What is a Colocation Data Center?"
    ],
    "new": 6,
-   "updated": 8,
+   "updated": 7,
    "bulk": [],
    "programmatic": [
     {
@@ -507,7 +499,7 @@
    "error": null,
    "method": "sitemap",
    "url": "https://www.coresite.com/sitemap.xml",
-   "pages": 768,
+   "pages": 769,
    "undated": 0,
    "new_urls": 1,
    "play": "Publishes small amounts on community, careers, satellite links and cloud direct connect costs.",
@@ -517,9 +509,9 @@
    "name": "Expedient",
    "site": "https://www.expedient.com",
    "you": false,
-   "n": 2,
-   "site_pages": 1790,
-   "n_prev": 6,
+   "n": 3,
+   "site_pages": 1813,
+   "n_prev": 1,
    "refreshed": 2,
    "mix": {
     "compare": 0,
@@ -541,7 +533,7 @@
     "expedient ai ctrl next generation platform",
     "ai governance and infrastructure"
    ],
-   "unclassified": 0,
+   "unclassified": 1,
    "removed": 4,
    "removed_titles": [
     "Medcom solutions",
@@ -549,38 +541,66 @@
     "More than business resiliency with unlimited systems",
     "53"
    ],
-   "new": 0,
+   "new": 1,
    "updated": 2,
    "bulk": [],
    "programmatic": [
     {
      "section": "knowledgebase",
      "pages": 798,
-     "new": 4
+     "new": 21
     },
     {
      "section": "about",
      "pages": 214,
-     "new": 1
+     "new": 0
     },
     {
      "section": "collection",
-     "pages": 109,
-     "new": 0
+     "pages": 110,
+     "new": 1
     }
    ],
    "ok": true,
    "error": null,
    "method": "sitemap",
    "url": "https://expedient.com/sitemap.xml",
-   "pages": 1790,
-   "undated": 892,
-   "new_urls": 0,
+   "pages": 1792,
+   "undated": 893,
+   "new_urls": 23,
    "play": "Publishes almost nothing new: two webinar pages on Nutanix multi-tenant and AI CTRL.",
    "aimed": "Existing customers and Nutanix prospects"
   }
  ],
  "pages": [
+  {
+   "site": "Flexential",
+   "url": "https://www.flexential.com/resources/blog/race-ai-capacity-starts-now",
+   "title": "The new race for AI capacity: Why smart infrastructure planning starts now",
+   "date": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "published": null,
+   "first_seen": "2026-10-20T00:50:15+00:00",
+   "type": "research",
+   "stage": "learning",
+   "topic": "AI infrastructure capacity planning",
+   "search": "AI infrastructure capacity data center planning",
+   "why": "Establishes Flexential as infrastructure expert addressing AI scaling urgency."
+  },
+  {
+   "site": "Digital Realty",
+   "url": "https://www.digitalrealty.com/resources/videos/sydney-metro-hype",
+   "title": "Sydney: Australia’s gateway to the world | Digital Realty",
+   "date": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "published": "2026-11-12T00:00:00+00:00",
+   "first_seen": "2026-11-16T15:53:01+00:00",
+   "type": "news",
+   "stage": "learning",
+   "topic": "Sydney data centers Australia",
+   "search": "digital realty sydney data center",
+   "why": "Showcases Sydney metro capabilities to prospects exploring APAC infrastructure options."
+  },
   {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/denver",
@@ -624,34 +644,6 @@
    "why": "Helps prospects understand TierPoint's positioning against broader IT infrastructure competitors."
   },
   {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/webinars/cio-strategies-for-a-production-ready-scalable-ai-infrastructure",
-   "title": "CIO Strategies for a Production-Ready, Scalable AI Infrastructure | Digital Realty",
-   "date": "2026-12-07T19:43:34+00:00",
-   "kind": "updated",
-   "published": "2026-09-21T00:00:00+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "opinion",
-   "stage": "learning",
-   "topic": "AI infrastructure strategies for enterprises",
-   "search": "production ready scalable AI infrastructure",
-   "why": "Establishes thought leadership on AI infrastructure planning with data center expertise."
-  },
-  {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/blog/emea-ai-imperative-gdis-2026-data-insights",
-   "title": "EMEA AI Imperative: GDIS 2026 Data Insights | Digital Realty",
-   "date": "2026-12-07T19:43:34+00:00",
-   "kind": "updated",
-   "published": "2026-10-16T00:00:00+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "EMEA AI infrastructure data insights",
-   "search": "EMEA AI strategy data center infrastructure",
-   "why": "Establishes thought leadership on AI infrastructure needs in European market."
-  },
-  {
    "site": "Flexential",
    "url": "https://www.flexential.com/resources/blog/balancing-power-and-progress",
    "title": "Balancing power and progress: Building sustainable AI infrastructure that lasts",
@@ -692,34 +684,6 @@
    "topic": "Third-party security risk management",
    "search": "how to manage third-party security risks",
    "why": "Establishes expertise in vendor security to attract buyers evaluating managed security services."
-  },
-  {
-   "site": "Expedient",
-   "url": "https://expedient.com/events/2026-11-19-announcing-expedient-ai-ctrl/",
-   "title": "Introducing the Next Generation of Expedient AI CTRL | Expedient Webinar - Expedient",
-   "date": "2026-11-30T19:20:49+00:00",
-   "kind": "updated",
-   "published": "2026-10-20T13:00:00+00:00",
-   "first_seen": "2026-11-02T16:02:33+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Expedient AI CTRL next generation platform",
-   "search": "Expedient AI CTRL webinar November 2026",
-   "why": "Showcases new product capabilities to existing customers and prospects interested in AI governance."
-  },
-  {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/videos/sydney-metro-hype",
-   "title": "Sydney: Australia’s gateway to the world | Digital Realty",
-   "date": "2026-11-30T19:20:49+00:00",
-   "kind": "updated",
-   "published": "2026-11-12T00:00:00+00:00",
-   "first_seen": "2026-11-16T15:53:01+00:00",
-   "type": "news",
-   "stage": "learning",
-   "topic": "Sydney data centers Australia",
-   "search": "digital realty sydney data center",
-   "why": "Showcases Sydney metro capabilities to prospects exploring APAC infrastructure options."
   },
   {
    "site": "Expedient",
@@ -776,20 +740,6 @@
    "topic": "Microsoft Copilot hands-on workshop training",
    "search": "Microsoft Copilot training workshop prompt engineering",
    "why": "Establishes TierPoint as a Microsoft partner delivering practical AI adoption training for enterprises."
-  },
-  {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/blog/ai-power-cooling-financial-services",
-   "title": "AI Power & Cooling for Financial Services | Digital Realty",
-   "date": "2026-11-16T15:53:01+00:00",
-   "kind": "updated",
-   "published": "2026-10-16T00:00:00+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "AI power cooling financial services",
-   "search": "AI power cooling infrastructure financial services",
-   "why": "Educates financial services prospects on AI infrastructure demands and Digital Realty's solutions."
   },
   {
    "site": "Digital Realty",
@@ -972,20 +922,6 @@
    "topic": "CoreSite community support vision",
    "search": "CoreSite community support initiative",
    "why": "Builds brand loyalty and shows commitment to social responsibility values."
-  },
-  {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/blog/emeas-ai-imperative-what-the-2026-global-data-insights-survey-reveals",
-   "title": "EMEA AI Imperative: GDIS 2026 Reveals Seven Routes to AI Execution | Digital Realty",
-   "date": "2026-11-09T16:28:00+00:00",
-   "kind": "updated",
-   "published": "2026-10-14T00:00:00+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "EMEA AI execution infrastructure requirements",
-   "search": "EMEA AI infrastructure trends 2026",
-   "why": "Positions Digital Realty as authority on regional AI infrastructure needs and solutions."
   },
   {
    "site": "TierPoint",
@@ -1196,34 +1132,6 @@
    "topic": "Data center design and features",
    "search": "data center design best practices",
    "why": "Shows CoreSite's design philosophy and capabilities to buyers evaluating colocation providers."
-  },
-  {
-   "site": "TierPoint",
-   "url": "https://www.tierpoint.com/services/cloud-services-solutions/public-cloud/",
-   "title": "Managed Public Cloud Services: Azure & AWS | TierPoint",
-   "date": "2026-11-02T16:02:33+00:00",
-   "kind": "updated",
-   "published": "2023-09-19T14:59:28+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Managed public cloud services",
-   "search": "managed public cloud services Azure AWS",
-   "why": "Positions TierPoint's cloud management offering against self-managed alternatives for buyers evaluating options."
-  },
-  {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/analyst-reports/what-enterprises-want-from-an-infrastructure-partner",
-   "title": "IDC Spotlight: The Sovereignty Checklist — What Enterprises Want from an Infrastructure Partner | Digital Realty",
-   "date": "2026-11-02T16:02:33+00:00",
-   "kind": "updated",
-   "published": "2026-10-16T00:00:00+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "research",
-   "stage": "buying",
-   "topic": "Sovereign infrastructure partner selection",
-   "search": "what enterprises want infrastructure partner",
-   "why": "Positions Digital Realty as preferred vendor for enterprise sovereign infrastructure decisions."
   },
   {
    "site": "Digital Realty",
@@ -2347,20 +2255,6 @@
   },
   {
    "site": "TierPoint",
-   "url": "https://www.tierpoint.com/services/it-disaster-recovery-services/draas/",
-   "title": "Disaster Recovery As A Service (DRaaS) | TierPoint",
-   "date": "2026-10-26T13:09:43+00:00",
-   "kind": "updated",
-   "published": "2024-05-06T14:13:53+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Disaster recovery as a service",
-   "search": "disaster recovery as a service DRaaS",
-   "why": "Positions TierPoint's DRaaS offerings against outages, ransomware threats, and competing providers."
-  },
-  {
-   "site": "TierPoint",
    "url": "https://www.tierpoint.com/microsoft-enterprise-agreement-contact-us/",
    "title": "Microsoft Engagement Agreements | TierPoint, LLC",
    "date": "2026-10-26T13:09:43+00:00",
@@ -2585,20 +2479,6 @@
   },
   {
    "site": "Flexential",
-   "url": "https://www.flexential.com/resources/blog/race-ai-capacity-starts-now",
-   "title": "The new race for AI capacity: Why smart infrastructure planning starts now",
-   "date": "2026-10-22T23:29:43+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "research",
-   "stage": "learning",
-   "topic": "AI infrastructure capacity planning",
-   "search": "AI infrastructure capacity data center planning",
-   "why": "Establishes Flexential as infrastructure expert addressing AI scaling urgency."
-  },
-  {
-   "site": "Flexential",
    "url": "https://www.flexential.com/resources/report/top-4-myths-about-data-centers",
    "title": "The top 4 myths about data centers",
    "date": "2026-10-22T23:24:55+00:00",
@@ -2610,146 +2490,6 @@
    "topic": "Data center myths and enterprise infrastructure",
    "search": "data center myths AI factories explained",
    "why": "Positions Flexential as educational authority distinguishing enterprise data centers from hyperscalers."
-  },
-  {
-   "site": "CoreSite",
-   "url": "https://www.coresite.com/blog/from-orbit-to-online-how-satellite-internet-and-data-centers-connect-the-world",
-   "title": "From Orbit to Online: How Satellite Internet and Data Centers Connect the World",
-   "date": "2026-10-22T22:54:06+00:00",
-   "kind": "updated",
-   "published": "2026-07-23T15:00:02+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "howto",
-   "stage": "learning",
-   "topic": "satellite internet data centers connectivity",
-   "search": "how satellite internet data centers work together",
-   "why": "Educates prospects on satellite connectivity infrastructure, positioning CoreSite data centers as critical backbone."
-  },
-  {
-   "site": "CoreSite",
-   "url": "https://www.coresite.com/resource-category/use-cases",
-   "title": "Data Center Use Cases - CoreSite",
-   "date": "2026-10-20T00:00:00+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "list",
-   "stage": "learning",
-   "topic": "Data center use cases and solutions",
-   "search": "data center use cases examples",
-   "why": "Showcases real-world applications to help prospects understand CoreSite's capabilities."
-  },
-  {
-   "site": "Expedient",
-   "url": "https://expedient.com/vmware-test-drive-legacy/",
-   "title": "Expedient | Test the performanceof the enterprise cloud",
-   "date": "2026-10-19T18:51:31+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "VMware enterprise cloud trial",
-   "search": "VMware test drive enterprise cloud",
-   "why": "Converts prospects into free trial users to experience their cloud infrastructure firsthand."
-  },
-  {
-   "site": "Expedient",
-   "url": "https://expedient.com/vrtours/cmh3/",
-   "title": "CMH3_MappedTourInfo",
-   "date": "2026-10-19T18:51:31+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "Virtual data center facility tour",
-   "search": "data center tour virtual CMH3",
-   "why": "Lets prospects explore facility infrastructure before deciding on colocation provider."
-  },
-  {
-   "site": "Expedient",
-   "url": "https://expedient.com/aqueduct.html",
-   "title": "Aqueduct",
-   "date": "2026-10-19T18:51:27+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Aqueduct hybrid IT infrastructure",
-   "search": "Aqueduct hybrid IT solution",
-   "why": "Promotes Expedient's proprietary hybrid IT solution to buyers evaluating deployment options."
-  },
-  {
-   "site": "Expedient",
-   "url": "https://expedient.com/savvior.html",
-   "title": "Savvior",
-   "date": "2026-10-19T18:51:27+00:00",
-   "kind": "unknown",
-   "published": null,
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "news",
-   "stage": "customers",
-   "topic": "Savvior acquisition announcement",
-   "search": "Expedient Savvior",
-   "why": "Announces acquisition to establish thought leadership in hybrid IT market."
-  },
-  {
-   "site": "TierPoint",
-   "url": "https://www.tierpoint.com/services/it-advisory-consulting/aws-consulting-services/",
-   "title": "AWS Consulting Services | TierPoint, LLC",
-   "date": "2026-10-16T04:13:49+00:00",
-   "kind": "updated",
-   "published": "2025-02-10T23:14:24+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "comparing",
-   "topic": "AWS consulting services",
-   "search": "AWS consulting services migration cost optimization",
-   "why": "Showcases AWS expertise and practices to attract companies evaluating cloud migration partners."
-  },
-  {
-   "site": "TierPoint",
-   "url": "https://www.tierpoint.com/services/it-advisory-consulting/azure-consulting-services/",
-   "title": "Azure Consulting Services | Expert Microsoft Partner",
-   "date": "2026-10-16T04:10:53+00:00",
-   "kind": "updated",
-   "published": "2024-01-15T20:33:47+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Azure consulting services",
-   "search": "Azure consulting services",
-   "why": "Targets enterprises evaluating Azure partners for migration and infrastructure consulting needs."
-  },
-  {
-   "site": "TierPoint",
-   "url": "https://www.tierpoint.com/services/cloud-services-solutions/public-cloud/managed-aws/",
-   "title": "AWS Managed Services by a Trusted AWS Advanced Tier Partner",
-   "date": "2026-10-16T04:02:50+00:00",
-   "kind": "updated",
-   "published": "2024-11-20T22:35:52+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "AWS managed services provider",
-   "search": "AWS managed services provider",
-   "why": "Converts buyers seeking managed AWS support with credentials and service details."
-  },
-  {
-   "site": "TierPoint",
-   "url": "https://www.tierpoint.com/services/cloud-services-solutions/public-cloud/managed-azure/",
-   "title": "Azure Managed Services: Microsoft Cloud Solutions | TierPoint",
-   "date": "2026-10-16T03:57:51+00:00",
-   "kind": "updated",
-   "published": "2024-01-12T20:16:01+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "landing",
-   "stage": "buying",
-   "topic": "Azure managed services",
-   "search": "Azure managed services provider",
-   "why": "Converts Azure-ready buyers with Microsoft certification, support guarantees, and feature benefits."
   },
   {
    "site": "Digital Realty",
@@ -2764,20 +2504,6 @@
    "topic": "APAC infrastructure expansion strategy",
    "search": "APAC data center infrastructure guide",
    "why": "Educates early-stage prospects researching APAC expansion needs and infrastructure strategies."
-  },
-  {
-   "site": "Digital Realty",
-   "url": "https://www.digitalrealty.com/resources/solution-briefs/quantum-accelerated-ai-from-exploration-to-real-world-validation",
-   "title": "Quantum-accelerated AI: From exploration to real-world validation | Digital Realty",
-   "date": "2026-10-14T00:00:00+00:00",
-   "kind": "unknown",
-   "published": "2026-10-14T00:00:00+00:00",
-   "first_seen": "2026-10-20T00:50:15+00:00",
-   "type": "case",
-   "stage": "learning",
-   "topic": "Quantum-accelerated AI infrastructure",
-   "search": "quantum computing AI infrastructure",
-   "why": "Establishes Digital Realty as quantum-AI innovator, attracts early-stage research teams exploring cutting-edge solutions."
   },
   {
    "site": "Digital Realty",
@@ -3224,6 +2950,54 @@
      "updated": 0,
      "removed": 0,
      "pages": 669
+    }
+   }
+  },
+  {
+   "week": "2026-W52",
+   "date": "2026-12-21T15:32:13+00:00",
+   "sites": {
+    "TierPoint": {
+     "new": 3,
+     "updated": 7,
+     "removed": 2,
+     "pages": 783
+    },
+    "Equinix": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 0
+    },
+    "Digital Realty": {
+     "new": 2,
+     "updated": 32,
+     "removed": 40,
+     "pages": 764
+    },
+    "Flexential": {
+     "new": 0,
+     "updated": 15,
+     "removed": 1,
+     "pages": 822
+    },
+    "Rackspace Technology": {
+     "new": 0,
+     "updated": 0,
+     "removed": 0,
+     "pages": 1
+    },
+    "CoreSite": {
+     "new": 2,
+     "updated": 2,
+     "removed": 0,
+     "pages": 635
+    },
+    "Expedient": {
+     "new": 1,
+     "updated": 0,
+     "removed": 0,
+     "pages": 670
     }
    }
   }

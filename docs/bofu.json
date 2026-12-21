@@ -3,7 +3,7 @@
   "title": "Bottom-of-funnel content tracker",
   "niche": "Data center colocation, hybrid IT infrastructure, cloud and managed services",
   "you": "TierPoint",
-  "generated": "2026-12-15T01:58:26+00:00",
+  "generated": "2026-12-21T15:35:47+00:00",
   "state_updated": "2026-10-20T00:50:15+00:00",
   "repo": "nico497/TierPoint"
  },
@@ -40,7 +40,7 @@
  "sites": [
   {
    "name": "TierPoint",
-   "tracked": 796,
+   "tracked": 797,
    "considered": 692,
    "own_pricing": null,
    "hubs": []
@@ -75,8 +75,8 @@
   },
   {
    "name": "CoreSite",
-   "tracked": 769,
-   "considered": 634,
+   "tracked": 770,
+   "considered": 635,
    "own_pricing": null,
    "hubs": [
     "https://www.coresite.com/customer-stories"
@@ -84,7 +84,7 @@
   },
   {
    "name": "Expedient",
-   "tracked": 1794,
+   "tracked": 1817,
    "considered": 637,
    "own_pricing": null,
    "hubs": []
@@ -110,8 +110,8 @@
   "Aligned Data Centers"
  ],
  "excluded": {
-  "webinars, glossary, events and category pages": 175,
-  "templated pages": 2701,
+  "webinars, glossary, events and category pages": 177,
+  "templated pages": 2723,
   "translated pages": 7086
  },
  "pages": [

@@ -703,7 +703,7 @@
    "pub": "2026-05-12T19:08:52+00:00",
    "mod": "2026-12-04T22:02:39+00:00",
    "fp": "bef8f3ce83b727ec",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-04T22:02:39+00:00"
   },
@@ -1138,7 +1138,7 @@
    "pub": "2026-01-26T18:00:28+00:00",
    "mod": "2026-12-03T20:18:22+00:00",
    "fp": "fd8dc59c24dc8e1c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:18:22+00:00"
   },
@@ -1458,14 +1458,20 @@
    "site": "TierPoint",
    "url": "https://www.tierpoint.com/blog/cybersecurity/7-ways-to-protect-against-sql-injection-attacks/",
    "title": "7 ways to protect against sql injection attacks",
-   "date": "2025-12-11T23:35:30+00:00",
-   "lastmod": "2025-12-11T23:35:30+00:00",
+   "date": "2026-12-18T05:37:03+00:00",
+   "lastmod": "2026-12-18T05:37:03+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2020-02-06T21:32:21+00:00",
+   "mod": "2026-12-18T05:37:03+00:00",
+   "fp": "e70f39269833743f",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-18T05:37:03+00:00"
   },
   "tierpoint.com/blog/cybersecurity/5-key-ddos-attacks-how-to-mitigate-them": {
    "site": "TierPoint",
@@ -2106,7 +2112,7 @@
    "pub": "2023-10-26T20:21:04+00:00",
    "mod": "2026-12-03T20:18:20+00:00",
    "fp": "340ceebdcf641e8c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:18:20+00:00"
   },
@@ -2138,7 +2144,7 @@
    "pub": "2023-11-02T22:04:05+00:00",
    "mod": "2026-12-03T20:18:25+00:00",
    "fp": "85e79a8047ec1ce0",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:18:25+00:00"
   },
@@ -3565,7 +3571,7 @@
    "url": "https://www.tierpoint.com/services/cloud-services-solutions/public-cloud/",
    "title": "Managed Public Cloud Services: Azure & AWS | TierPoint",
    "date": "2026-10-16T04:06:32+00:00",
-   "lastmod": "2026-12-07T21:58:42+00:00",
+   "lastmod": "2026-12-18T16:09:52+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": true,
@@ -3580,7 +3586,7 @@
    "pub": "2023-09-19T14:59:28+00:00",
    "mod": "2026-10-16T04:06:32+00:00",
    "fp": "27da045d00ad06ca",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-02T16:02:33+00:00",
    "bulk_pub": false,
@@ -3644,7 +3650,7 @@
    "url": "https://www.tierpoint.com/about-us/leadership/",
    "title": "TierPoint's Leadership Team and Board of Directors",
    "date": "2026-10-16T03:30:39+00:00",
-   "lastmod": "2026-12-14T16:28:31+00:00",
+   "lastmod": "2026-12-15T14:57:24+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -3659,7 +3665,7 @@
    "pub": "2022-05-25T18:38:01+00:00",
    "mod": "2026-10-16T03:30:39+00:00",
    "fp": "246e266d0ec939b4",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-10-16T03:30:39+00:00",
    "bulk_pub": false,
@@ -3817,12 +3823,13 @@
    "prog": null,
    "pub": "2025-09-18T15:13:39+00:00",
    "mod": "2026-10-02T18:30:41+00:00",
-   "fp": "d8c8f338e0fde0cc",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
+   "fp": "c00b220497f4fe13",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-10-02T18:30:41+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "tierpoint.com/data-centers": {
    "site": "TierPoint",
@@ -3924,7 +3931,7 @@
    "pub": "2024-05-10T21:16:10+00:00",
    "mod": "2026-09-24T20:31:33+00:00",
    "fp": "bd70438320c18f2d",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-09T16:28:00+00:00",
    "bulk_pub": false,
@@ -3951,7 +3958,7 @@
    "pub": "2022-05-13T15:37:56+00:00",
    "mod": "2026-09-11T18:45:27+00:00",
    "fp": "1657a1d54e4dc385",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:37:56+00:00",
    "bulk_pub": true,
@@ -4057,7 +4064,7 @@
    "pub": "2022-05-13T15:43:06+00:00",
    "mod": "2026-09-03T07:43:48+00:00",
    "fp": "0a215b8bafd3a2ac",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:43:06+00:00",
    "bulk_pub": true,
@@ -4111,7 +4118,7 @@
    "pub": "2024-01-08T13:00:00+00:00",
    "mod": "2026-09-03T07:39:44+00:00",
    "fp": "26f3f0f44fe0d91d",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2026-09-03T07:39:44+00:00",
    "bulk_pub": false,
@@ -4138,7 +4145,7 @@
    "pub": "2022-05-13T15:41:53+00:00",
    "mod": "2026-09-03T07:35:26+00:00",
    "fp": "9a2fcb0d8512d706",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:41:53+00:00",
    "bulk_pub": true,
@@ -4300,7 +4307,7 @@
    "pub": "2022-05-13T15:35:32+00:00",
    "mod": "2026-09-03T07:18:12+00:00",
    "fp": "8c4fb192dad05f48",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:35:32+00:00",
    "bulk_pub": true,
@@ -4327,7 +4334,7 @@
    "pub": "2022-05-13T15:32:01+00:00",
    "mod": "2026-09-03T07:15:35+00:00",
    "fp": "150d8d3eb5e9621c",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:32:01+00:00",
    "bulk_pub": true,
@@ -4393,7 +4400,7 @@
    "url": "https://www.tierpoint.com/data-centers/north-carolina/raleigh-rtp/",
    "title": "Raleigh rtp",
    "date": "2026-09-03T07:08:48+00:00",
-   "lastmod": "2026-09-03T07:08:48+00:00",
+   "lastmod": "2026-12-17T18:49:24+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -4411,7 +4418,7 @@
    "pub": "2022-05-13T15:29:14+00:00",
    "mod": "2026-09-03T07:08:48+00:00",
    "fp": "fd761103cc04d097",
-   "dates_checked": "2026-10-26T13:09:43+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:29:14+00:00",
    "bulk_type": "launch"
@@ -4519,7 +4526,7 @@
    "pub": "2022-05-13T15:18:47+00:00",
    "mod": "2026-09-03T07:02:02+00:00",
    "fp": "241f3befb41765f0",
-   "dates_checked": "2026-10-26T13:09:43+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:18:47+00:00",
    "bulk_type": "launch"
@@ -4762,7 +4769,7 @@
    "pub": "2022-05-13T15:01:28+00:00",
    "mod": "2026-09-03T06:34:55+00:00",
    "fp": "c1adcb0be4c9d90d",
-   "dates_checked": "2026-10-26T13:09:43+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "bulk",
    "event": "2022-05-13T15:01:28+00:00",
    "bulk_type": "launch"
@@ -4951,7 +4958,7 @@
    "pub": "2022-05-06T14:37:30+00:00",
    "mod": "2026-09-02T18:01:38+00:00",
    "fp": "59cae210f97135a5",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-09-02T18:01:38+00:00"
   },
@@ -5009,7 +5016,7 @@
    "pub": "2022-03-21T09:01:38+00:00",
    "mod": "2026-12-03T20:20:53+00:00",
    "fp": "3dfd296b7c47099c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:20:53+00:00"
   },
@@ -5510,7 +5517,7 @@
    "pub": "2026-09-17T19:55:35+00:00",
    "mod": "2026-12-04T19:55:05+00:00",
    "fp": "cb67cbe33a2dadbe",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-04T19:55:05+00:00"
   },
@@ -5659,7 +5666,7 @@
    "pub": "2022-05-31T19:38:34+00:00",
    "mod": "2026-12-03T20:19:22+00:00",
    "fp": "15bddc42b61c4d5f",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:19:22+00:00"
   },
@@ -5782,7 +5789,7 @@
    "pub": "2022-06-15T19:56:03+00:00",
    "mod": "2026-12-03T20:20:22+00:00",
    "fp": "0611c240e50860e5",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:20:22+00:00"
   },
@@ -5840,7 +5847,7 @@
    "pub": "2022-05-12T19:33:17+00:00",
    "mod": "2026-12-03T20:20:05+00:00",
    "fp": "f47501b6c329d2a6",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:20:05+00:00"
   },
@@ -5874,14 +5881,20 @@
    "site": "TierPoint",
    "url": "https://www.tierpoint.com/industry-it-solutions/professional-services/",
    "title": "Professional services",
-   "date": "2025-08-15T14:33:54+00:00",
-   "lastmod": "2025-08-15T14:33:54+00:00",
+   "date": "2026-12-18T05:48:58+00:00",
+   "lastmod": "2026-12-18T05:48:58+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2022-05-12T18:36:16+00:00",
+   "mod": "2026-12-18T05:48:58+00:00",
+   "fp": "3f917793aed6adc4",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-18T05:48:58+00:00"
   },
   "tierpoint.com/industry-it-solutions/technology-companies": {
    "site": "TierPoint",
@@ -5939,14 +5952,21 @@
    "site": "TierPoint",
    "url": "https://www.tierpoint.com/data-centers/north-carolina/",
    "title": "North carolina",
-   "date": "2025-08-15T13:32:24+00:00",
-   "lastmod": "2025-08-15T13:32:24+00:00",
+   "date": "2026-12-17T17:59:38+00:00",
+   "lastmod": "2026-12-17T17:59:38+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
-   "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_pub": true,
+   "bulk_mod": false,
+   "pub": "2022-05-13T14:49:54+00:00",
+   "mod": "2026-12-17T17:59:38+00:00",
+   "fp": "95281e20851a68ef",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "bulk",
+   "event": "2022-05-13T14:49:54+00:00",
+   "bulk_type": "launch"
   },
   "tierpoint.com/data-centers/texas": {
    "site": "TierPoint",
@@ -6069,14 +6089,20 @@
    "site": "TierPoint",
    "url": "https://www.tierpoint.com/solutions/it-cost-optimization/",
    "title": "It cost optimization",
-   "date": "2025-04-01T19:22:14+00:00",
-   "lastmod": "2025-04-01T19:22:14+00:00",
+   "date": "2026-12-18T05:54:53+00:00",
+   "lastmod": "2026-12-18T05:54:53+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2022-03-22T07:38:26+00:00",
+   "mod": "2026-12-18T05:54:53+00:00",
+   "fp": "5ee8bdc69e11645f",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-18T05:54:53+00:00"
   },
   "tierpoint.com/solutions/cloud-enhanced-digital-transformation": {
    "site": "TierPoint",
@@ -6093,7 +6119,7 @@
    "pub": "2022-05-12T19:34:24+00:00",
    "mod": "2026-12-03T20:19:52+00:00",
    "fp": "37f0c5500f7a7118",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:19:52+00:00"
   },
@@ -6115,7 +6141,7 @@
    "url": "https://www.tierpoint.com/solutions/business-continuity-and-resilience/",
    "title": "Ensure Business Continuity | TierPoint, LLC",
    "date": "2026-12-03T20:19:37+00:00",
-   "lastmod": "2026-12-03T20:19:37+00:00",
+   "lastmod": "2026-12-18T05:47:29+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -6123,11 +6149,11 @@
    "bulk_pub": false,
    "bulk_mod": false,
    "pub": "2022-05-12T19:28:18+00:00",
-   "mod": "2026-12-03T20:19:37+00:00",
+   "mod": "2026-12-18T05:47:29+00:00",
    "fp": "c0810f7bb544e6df",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-12-03T20:19:37+00:00"
+   "event": "2026-12-18T05:47:29+00:00"
   },
   "tierpoint.com/solutions/proactive-security": {
    "site": "TierPoint",
@@ -6954,7 +6980,7 @@
    "pub": "2024-12-05T21:59:06+00:00",
    "mod": "2026-12-03T20:20:35+00:00",
    "fp": "07f4a9d379ae0574",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:20:35+00:00"
   },
@@ -8169,7 +8195,7 @@
    "pub": "2025-06-23T13:00:00+00:00",
    "mod": "2026-12-03T20:18:23+00:00",
    "fp": "87ee9cd11bf2b8ff",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-03T20:18:23+00:00"
   },
@@ -9627,7 +9653,7 @@
    "pub": "2026-06-24T14:39:23+00:00",
    "mod": "2026-12-04T23:05:13+00:00",
    "fp": "a9cdfad62879bd88",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-04T23:05:13+00:00",
    "bulk_pub": false,
@@ -9646,7 +9672,7 @@
    "pub": "2026-06-24T14:21:21+00:00",
    "mod": "2026-12-04T23:04:03+00:00",
    "fp": "a13b71bae45e3063",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-04T23:04:03+00:00",
    "bulk_pub": false,
@@ -9990,7 +10016,7 @@
    "pub": "2026-01-30T17:52:14+00:00",
    "mod": "2026-12-04T23:06:21+00:00",
    "fp": "83e2da3597ece304",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-04T23:06:21+00:00",
    "bulk_pub": false,
@@ -10009,7 +10035,7 @@
    "pub": "2026-01-30T18:01:05+00:00",
    "mod": "2026-12-04T23:05:47+00:00",
    "fp": "d57f8a6c0c593e9b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-12-04T23:05:47+00:00",
    "bulk_pub": false,
@@ -10568,7 +10594,7 @@
    "pub": "2026-05-08T03:18:07+00:00",
    "mod": "2026-09-09T15:50:26+00:00",
    "fp": "8d187539e77ca5ca",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-09-09T15:50:26+00:00",
    "bulk_pub": false,
@@ -10617,14 +10643,20 @@
    "site": "TierPoint",
    "url": "https://www.tierpoint.com/podcast/ep-52-financial-clarity-in-an-ai-first-world-with-kunal-agarwal/",
    "title": "Ep 52 financial clarity in an ai first world with kunal agarwal",
-   "date": "2026-08-13T14:22:50+00:00",
-   "lastmod": "2026-08-13T14:22:50+00:00",
+   "date": "2026-12-17T15:19:17+00:00",
+   "lastmod": "2026-12-17T15:19:17+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2026-08-06T13:21:05+00:00",
+   "mod": "2026-12-17T15:19:17+00:00",
+   "fp": "ff06f3f4ab447d22",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-17T15:19:17+00:00"
   },
   "tierpoint.com/podcast/ep-50-building-secure-ai-with-anthony-baio": {
    "site": "TierPoint",
@@ -11499,7 +11531,7 @@
    "pub": null,
    "mod": null,
    "fp": "181a11837aa9f086",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-29T20:52:00+00:00"
   },
@@ -13679,7 +13711,7 @@
    "pub": "2024-09-13T00:00:00+00:00",
    "mod": null,
    "fp": "c93852e8a54da236",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-23T18:16:55+00:00",
    "fp_verified": true
@@ -14159,7 +14191,7 @@
    "pub": null,
    "mod": null,
    "fp": "f1069000cc5c37b2",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-12T19:56:00+00:00"
   },
@@ -15316,7 +15348,7 @@
    "pub": "2025-01-23T00:00:00+00:00",
    "mod": null,
    "fp": "a6f1e6cf65b84b67",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-16T15:53:01+00:00",
    "fp_verified": true
@@ -15379,10 +15411,10 @@
    "bulk_mod": false,
    "pub": "2025-01-31T00:00:00+00:00",
    "mod": null,
-   "fp": "369f61b16c466e83",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "fp": "4944eebda44f28c7",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-16T15:53:01+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "fp_verified": true
   },
   "digitalrealty.com/about/newsroom/press-releases/123306/digital-realty-and-exa-infrastructure-partner-to-advance-crete-as-a-major-connectivity-hub": {
@@ -15411,7 +15443,7 @@
    "pub": null,
    "mod": null,
    "fp": "d2dd8ef75dfb5f3b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-12T19:54:00+00:00"
   },
@@ -15445,12 +15477,13 @@
    "prog": null,
    "pub": "2025-02-07T00:00:00+00:00",
    "mod": null,
-   "fp": "d7858432170e784a",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
-   "kind": "unknown",
-   "event": "2025-02-07T00:00:00+00:00",
+   "fp": "474c66cecc6123c0",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "digitalrealty.com/about/newsroom/press-releases/123308/digital-realty-reports-fourth-quarter-2024-results": {
    "site": "Digital Realty",
@@ -15483,7 +15516,7 @@
    "pub": null,
    "mod": null,
    "fp": "4871b72cf21038dd",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-02T16:03:00+00:00",
    "bulk_pub": false,
@@ -15789,7 +15822,7 @@
    "pub": "2025-03-31T00:00:00+00:00",
    "mod": null,
    "fp": "08d5ef57094b0a13",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-30T19:20:49+00:00",
    "fp_verified": true
@@ -15984,10 +16017,10 @@
    "bulk_mod": false,
    "pub": "2025-05-13T00:00:00+00:00",
    "mod": null,
-   "fp": "1db3be9e07b39584",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "fp": "6adc24cbfdc59a2b",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-09T16:28:00+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "fp_verified": true
   },
   "digitalrealty.com/about/newsroom/press-releases/123324/digital-realty-expands-peering-environment-in-maputo-with-mozambique-internet-exchange-point-of-presence": {
@@ -16093,7 +16126,7 @@
    "pub": null,
    "mod": null,
    "fp": "cd6eaf3e62b663e5",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-12T19:49:00+00:00"
   },
@@ -16527,7 +16560,8 @@
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "digitalrealty.com/resources/webinars/accelerating-ai-by-solving-for-data-gravity": {
    "site": "Digital Realty",
@@ -16583,7 +16617,7 @@
    "pub": "2025-08-05T00:00:00+00:00",
    "mod": null,
    "fp": "4db2cffbe87a281d",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2025-08-05T00:00:00+00:00"
   },
@@ -16615,7 +16649,7 @@
    "pub": null,
    "mod": null,
    "fp": "c110ed251e12736f",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-12T19:50:00+00:00"
   },
@@ -17856,7 +17890,7 @@
    "pub": "2026-12-03T00:00:00+00:00",
    "mod": null,
    "fp": "c4acdc69af0b0581",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "new",
    "event": "2026-12-03T00:00:00+00:00"
   },
@@ -18341,14 +18375,20 @@
    "site": "Digital Realty",
    "url": "https://www.digitalrealty.com/resources/videos/ai-success-starts-with-the-right-infrastructure-how-companies-scale-effectively",
    "title": "Ai success starts with the right infrastructure how companies scale effectively",
-   "date": "2026-09-25T22:19:00+00:00",
-   "lastmod": "2026-09-25T22:19:00+00:00",
+   "date": "2026-12-17T21:40:00+00:00",
+   "lastmod": "2026-12-17T21:40:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2026-03-09T00:00:00+00:00",
+   "mod": null,
+   "fp": "328a3d891fbd965f",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "unknown",
+   "event": "2026-03-09T00:00:00+00:00"
   },
   "digitalrealty.com/resources/videos/hear-from-the-people-powering-digital": {
    "site": "Digital Realty",
@@ -18378,7 +18418,7 @@
    "pub": "2026-03-10T00:00:00+00:00",
    "mod": null,
    "fp": "437d518635ce245b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-03-10T00:00:00+00:00"
   },
@@ -18705,7 +18745,7 @@
    "pub": "2026-04-08T00:00:00+00:00",
    "mod": null,
    "fp": "237834f24f4c0134",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-04-08T00:00:00+00:00"
   },
@@ -19071,14 +19111,20 @@
    "site": "Digital Realty",
    "url": "https://www.digitalrealty.com/resources/case-studies/flatex",
    "title": "Flatex",
-   "date": "2026-09-25T19:11:00+00:00",
-   "lastmod": "2026-09-25T19:11:00+00:00",
+   "date": "2026-12-17T08:25:00+00:00",
+   "lastmod": "2026-12-17T08:25:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": "2024-08-20T00:00:00+00:00",
+   "mod": null,
+   "fp": "a35ca0424076950c",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "unknown",
+   "event": "2024-08-20T00:00:00+00:00"
   },
   "digitalrealty.com/resources/data-sheets/remote-access-kvmip-service": {
    "site": "Digital Realty",
@@ -19268,7 +19314,7 @@
    "pub": "2026-12-10T00:00:00+00:00",
    "mod": null,
    "fp": "fc1ff2dabd9f63e0",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "new",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -19908,12 +19954,13 @@
    "prog": null,
    "pub": "2026-07-06T00:00:00+00:00",
    "mod": null,
-   "fp": "b0ea02590091c1b8",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
-   "kind": "unknown",
-   "event": "2026-07-06T00:00:00+00:00",
+   "fp": "64f5ec4acee033c2",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "digitalrealty.com/resources/videos/digital-realty-innovation-lab-in-london": {
    "site": "Digital Realty",
@@ -20160,10 +20207,11 @@
    "bulk_mod": false,
    "pub": "2026-08-03T00:00:00+00:00",
    "mod": null,
-   "fp": "42b23da8609b7a87",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
-   "kind": "unknown",
-   "event": "2026-08-03T00:00:00+00:00"
+   "fp": "7a0cd9895ec1d08d",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "digitalrealty.com/resources/blog/chicago-north-americas-financial-powerhouse-meets-the-future-of-ai-infrastructure": {
    "site": "Digital Realty",
@@ -20224,7 +20272,7 @@
    "pub": "2026-08-10T00:00:00+00:00",
    "mod": null,
    "fp": "d0d574cb97953cb6",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-08-10T00:00:00+00:00"
   },
@@ -20640,12 +20688,13 @@
    "prog": null,
    "pub": "2026-09-30T00:00:00+00:00",
    "mod": null,
-   "fp": "13df925ac408f0e7",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
-   "kind": "unknown",
-   "event": "2026-09-30T00:00:00+00:00",
+   "fp": "7e254481627aa49f",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "digitalrealty.com/about/newsroom/press-releases/3351782/digital-realty-breaks-ground-on-new-state-of-the-art-data-center-in-switzerland": {
    "site": "Digital Realty",
@@ -21018,10 +21067,11 @@
    "bulk_mod": false,
    "pub": "2026-09-14T00:00:00+00:00",
    "mod": null,
-   "fp": "30da671f8bb771a1",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
-   "kind": "unknown",
-   "event": "2026-09-14T00:00:00+00:00"
+   "fp": "b5fe6ffc43b7ff45",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "digitalrealty.com/about/newsroom/press-releases/3362195/digital-realty-launches-servicefabric-mcp-bringing-ai-native-programmable-control-to-800-data-centers": {
    "site": "Digital Realty",
@@ -21178,10 +21228,10 @@
    "prog": null,
    "pub": "2026-09-28T00:00:00+00:00",
    "mod": null,
-   "fp": "ea5222d8837ec62e",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
+   "fp": "72c3eb42cd4566a2",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-30T19:20:49+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -21281,12 +21331,13 @@
    "prog": null,
    "pub": "2026-10-02T00:00:00+00:00",
    "mod": null,
-   "fp": "920c0707287b8c16",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
-   "kind": "unknown",
-   "event": "2026-10-02T00:00:00+00:00",
+   "fp": "cf877a3a298c155b",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "digitalrealty.com/resources/blog/hong-kong-data-centers": {
    "site": "Digital Realty",
@@ -21307,10 +21358,10 @@
    "prog": null,
    "pub": "2026-10-13T00:00:00+00:00",
    "mod": null,
-   "fp": "9e01632f7f857706",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "fp": "b61b1661de698f61",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-23T18:16:55+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -21446,10 +21497,10 @@
    "prog": null,
    "pub": "2026-10-14T00:00:00+00:00",
    "mod": null,
-   "fp": "1f365489a841097e",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "fp": "51f1b658f70ca6c6",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-23T18:16:55+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -22394,7 +22445,7 @@
    "pub": null,
    "mod": null,
    "fp": "35c796194a709c2f",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-04T23:38:00+00:00"
   },
@@ -22437,7 +22488,7 @@
    "pub": null,
    "mod": null,
    "fp": "c850a054bafa2c4a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-04T22:47:00+00:00"
   },
@@ -22504,7 +22555,8 @@
    "fp": "faa601f34ccc7658",
    "dates_checked": "2026-12-15T01:55:17+00:00",
    "kind": "unknown",
-   "event": "2026-09-30T15:59:00+00:00"
+   "event": "2026-09-30T15:59:00+00:00",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "digitalrealty.com/resources/solution-briefs/digital-media": {
    "site": "Digital Realty",
@@ -22556,7 +22608,8 @@
    "fp": "cf2142971961cdca",
    "dates_checked": "2026-12-07T19:43:34+00:00",
    "kind": "unknown",
-   "event": "2026-09-30T16:01:00+00:00"
+   "event": "2026-09-30T16:01:00+00:00",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "digitalrealty.com/resources/solution-briefs/professional-services-industry": {
    "site": "Digital Realty",
@@ -22608,7 +22661,8 @@
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "digitalrealty.com/resources/solution-briefs/healthcare-industry": {
    "site": "Digital Realty",
@@ -22634,7 +22688,8 @@
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "digitalrealty.com/resources/videos/technative-interview-hpe": {
    "site": "Digital Realty",
@@ -26635,7 +26690,7 @@
    "pub": null,
    "mod": null,
    "fp": "83fc64154c7c6e70",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-29T18:50:00+00:00"
   },
@@ -27272,10 +27327,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "21b786bb8e69c34c",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
-   "kind": "unknown",
-   "event": "2026-09-29T18:53:00+00:00"
+   "fp": "7cfa24e8b0c7b186",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "digitalrealty.com/resources/videos/platformdigital-2-0-vision-and-roadmap": {
    "site": "Digital Realty",
@@ -27825,7 +27881,7 @@
    "pub": "2019-03-05T00:00:00+00:00",
    "mod": null,
    "fp": "21c0d7d96e0a02c2",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2019-03-05T00:00:00+00:00"
   },
@@ -29549,7 +29605,7 @@
    "pub": null,
    "mod": null,
    "fp": "4e837a0f2f357d44",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-23T22:30:00+00:00"
   },
@@ -32228,7 +32284,7 @@
    "pub": null,
    "mod": null,
    "fp": "08dea6821ae3420c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-04T22:13:00+00:00"
   },
@@ -32668,14 +32724,20 @@
    "site": "Digital Realty",
    "url": "https://www.digitalrealty.com/resources/solution-briefs/optimizing-retail-data-exchange",
    "title": "Optimizing retail data exchange",
-   "date": "2026-09-25T20:56:00+00:00",
-   "lastmod": "2026-09-25T20:56:00+00:00",
+   "date": "2026-12-17T14:25:00+00:00",
+   "lastmod": "2026-12-17T14:25:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": null,
+   "fp": "f3046d3d860dc49f",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "unknown",
+   "event": "2026-12-17T14:25:00+00:00"
   },
   "digitalrealty.com/resources/webinars/the-digital-immune-system": {
    "site": "Digital Realty",
@@ -32777,7 +32839,7 @@
    "pub": null,
    "mod": null,
    "fp": "b2c4b699afede403",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-02T15:31:00+00:00",
    "bulk_pub": false,
@@ -32952,7 +33014,7 @@
    "pub": null,
    "mod": null,
    "fp": "91c7e9c85be8028d",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-01T17:09:00+00:00"
   },
@@ -33090,7 +33152,7 @@
    "url": "https://www.digitalrealty.com/platform-digital/colocation",
    "title": "Colocation Provider | PlatformDIGITAL® | Digital Realty",
    "date": "2026-10-01T16:33:00+00:00",
-   "lastmod": "2026-10-01T16:33:00+00:00",
+   "lastmod": "2026-12-15T15:54:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": true,
@@ -33106,10 +33168,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "8a2ca7dd1070dce0",
-   "dates_checked": "2026-12-07T19:43:34+00:00",
-   "kind": "unknown",
-   "event": "2026-10-01T16:33:00+00:00"
+   "fp": "53bf8a10e2b2bf6e",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "digitalrealty.com/data-centers/americas/sao-paulo/sp04": {
    "site": "Digital Realty",
@@ -33225,7 +33288,7 @@
    "pub": null,
    "mod": null,
    "fp": "ea7cf0129f4eabfa",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-01T16:53:00+00:00"
   },
@@ -33662,7 +33725,7 @@
    "pub": null,
    "mod": null,
    "fp": "26006692bf7be996",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-01T16:02:00+00:00"
   },
@@ -33713,10 +33776,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "8276ca109992b2e7",
-   "dates_checked": "2026-10-26T13:09:43+00:00",
-   "kind": "unknown",
-   "event": "2026-10-01T16:18:00+00:00"
+   "fp": "a98b1902e8ba16cf",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "digitalrealty.com/about/sustainability": {
    "site": "Digital Realty",
@@ -33810,7 +33874,7 @@
    "url": "https://www.digitalrealty.com/about/sustainability/green-bond",
    "title": "Green bond",
    "date": "2026-10-01T14:38:00+00:00",
-   "lastmod": "2026-11-20T23:25:00+00:00",
+   "lastmod": "2026-12-17T10:33:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -33917,7 +33981,7 @@
    "url": "https://www.digitalrealty.com/about/leadership",
    "title": "Leadership",
    "date": "2026-09-30T22:32:00+00:00",
-   "lastmod": "2026-10-23T16:21:00+00:00",
+   "lastmod": "2026-12-17T22:41:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -33994,7 +34058,7 @@
    "url": "https://www.digitalrealty.com/data-centers/design",
    "title": "Design",
    "date": "2025-09-08T19:44:00+00:00",
-   "lastmod": "2025-09-08T19:44:00+00:00",
+   "lastmod": "2026-12-15T15:57:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -34345,10 +34409,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "b82c82e4affa96e1",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
-   "kind": "unknown",
-   "event": "2026-09-30T15:56:00+00:00"
+   "fp": "ed3da66f4345835d",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "digitalrealty.com/resources/data-sheets/meeting-place-for-companies": {
    "site": "Digital Realty",
@@ -35733,7 +35798,7 @@
    "pub": null,
    "mod": null,
    "fp": "1a5e5574dcef73dc",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-07T21:09:41+00:00"
   },
@@ -35779,7 +35844,7 @@
   "flexential.com/partners/brokers-advisors": {
    "site": "Flexential",
    "url": "https://www.flexential.com/partners/brokers-advisors",
-   "title": "Brokers advisors",
+   "title": "Brokers & Advisors",
    "date": "2026-12-08T15:24:39+00:00",
    "lastmod": "2026-12-08T15:24:39+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -35790,15 +35855,15 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "2e451bc0293c0bf7",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "821ce3ed2ecb57a0",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-08T15:24:39+00:00"
   },
   "flexential.com/partners/channel-partners": {
    "site": "Flexential",
    "url": "https://www.flexential.com/partners/channel-partners",
-   "title": "Channel partners",
+   "title": "Channel Partners",
    "date": "2026-12-08T16:30:39+00:00",
    "lastmod": "2026-12-08T16:30:39+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -35810,14 +35875,14 @@
    "pub": null,
    "mod": null,
    "fp": "b6b5cf278e7b287a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-08T16:30:39+00:00"
   },
   "flexential.com/partners/global-service-providers": {
    "site": "Flexential",
    "url": "https://www.flexential.com/partners/global-service-providers",
-   "title": "Global service providers",
+   "title": "Global Service Providers",
    "date": "2026-12-08T16:35:53+00:00",
    "lastmod": "2026-12-08T16:35:53+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -35829,7 +35894,7 @@
    "pub": null,
    "mod": null,
    "fp": "4b6e5f21d9e4db51",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-08T16:35:53+00:00"
   },
@@ -35939,7 +36004,7 @@
    "pub": null,
    "mod": null,
    "fp": "42465830e6e8767b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-09T21:45:04+00:00"
   },
@@ -39877,7 +39942,7 @@
    "pub": null,
    "mod": null,
    "fp": "d02b2017108260b7",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-04T18:01:33+00:00"
   },
@@ -40429,7 +40494,7 @@
    "pub": null,
    "mod": null,
    "fp": "0936ee89d7d8d3d6",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-03T21:09:09+00:00"
   },
@@ -40474,7 +40539,7 @@
    "pub": null,
    "mod": null,
    "fp": "6c3f5d6d1819282a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-25T00:05:23+00:00"
   },
@@ -40656,7 +40721,7 @@
    "pub": null,
    "mod": null,
    "fp": "3836d6f047e69885",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-22T23:37:29+00:00"
   },
@@ -40708,7 +40773,7 @@
    "pub": null,
    "mod": null,
    "fp": "f430e58f8ca77c73",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-22T23:33:07+00:00"
   },
@@ -41477,8 +41542,8 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "df33f82308f16e29",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "2a4d75cded0f7529",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-04T01:04:47+00:00"
   },
@@ -41913,7 +41978,7 @@
    "pub": null,
    "mod": null,
    "fp": "1945e320ef138ea5",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-09T17:54:53+00:00"
   },
@@ -42893,8 +42958,8 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "a0572b538b032359",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "56b3dd8ffa9d4f03",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-02T23:49:50+00:00"
   },
@@ -42951,8 +43016,8 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "78b702b0579fd074",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "d51bd865743f812e",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-24T22:47:54+00:00"
   },
@@ -43444,10 +43509,10 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "a2db9b21fe6aa748",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "fp": "68f1fde748c04427",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-16T15:53:01+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -43743,7 +43808,7 @@
    "pub": null,
    "mod": null,
    "fp": "3bbc5fe37f559071",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-09T17:52:59+00:00"
   },
@@ -43831,12 +43896,13 @@
    "prog": null,
    "pub": "2025-04-14T00:00:00+00:00",
    "mod": "2025-04-14T00:00:00+00:00",
-   "fp": "b9560ce83faeaec1",
-   "dates_checked": "2026-10-20T00:50:15+00:00",
-   "kind": "unknown",
-   "event": "2025-04-14T00:00:00+00:00",
+   "fp": "96d4c9ab35a673fb",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "fp_verified": true
   },
   "flexential.com/resources/blog/how-draas-reduces-downtime": {
    "site": "Flexential",
@@ -44510,7 +44576,7 @@
    "pub": null,
    "mod": null,
    "fp": "bf48b43928bf1ace",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-22T23:34:25+00:00"
   },
@@ -44757,10 +44823,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "efb8e7e42636598d",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
-   "kind": "unknown",
-   "event": "2026-10-22T23:29:43+00:00"
+   "fp": "f19dfae14629c4fc",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "flexential.com/resources/infographic/virtualization-strategy-checklist": {
    "site": "Flexential",
@@ -45390,7 +45457,7 @@
    "pub": null,
    "mod": null,
    "fp": "0d484a4256b4b763",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-09T17:28:52+00:00"
   },
@@ -46975,7 +47042,7 @@
    "pub": null,
    "mod": null,
    "fp": "7684c84caece3cf3",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-16T15:53:01+00:00",
    "bulk_pub": false,
@@ -47163,10 +47230,11 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "a499f7e91bde4df9",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
-   "kind": "unknown",
-   "event": "2026-09-16T14:36:24+00:00"
+   "fp": "29c6d8d5c3358512",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "updated",
+   "event": "2026-12-21T15:32:13+00:00",
+   "fp_verified": true
   },
   "flexential.com/products-services/interconnection/ip-bandwidth": {
    "site": "Flexential",
@@ -47665,10 +47733,10 @@
    "bulk_mod": false,
    "pub": null,
    "mod": null,
-   "fp": "f8ed10a9dd8d99f0",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "fp": "5fabea530974c07d",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
-   "event": "2026-11-16T15:53:01+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "fp_verified": true
   },
   "flexential.com/products-services/data-protection/managed-security": {
@@ -48505,7 +48573,7 @@
    "pub": null,
    "mod": null,
    "fp": "42315a14c19de30a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-01T00:00:00+00:00"
   },
@@ -48661,7 +48729,7 @@
   "coresite.com/data-center-locations/atlanta": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/atlanta",
-   "title": "Atlanta",
+   "title": "Atlanta Colocation Data Centers - CoreSite",
    "date": "2026-12-10T00:00:00+00:00",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -48673,7 +48741,7 @@
    "pub": null,
    "mod": null,
    "fp": "fc150df5004592c8",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -48801,7 +48869,7 @@
    "pub": null,
    "mod": "2026-09-22T19:05:16+00:00",
    "fp": "fd70f4c034895c40",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-22T19:05:16+00:00",
    "bulk_pub": false,
@@ -48972,19 +49040,25 @@
    "site": "CoreSite",
    "url": "https://www.coresite.com/ocx-bip-discounts-promo",
    "title": "Ocx bip discounts promo",
-   "date": "2026-06-30T00:00:00+00:00",
-   "lastmod": "2026-06-30T00:00:00+00:00",
+   "date": "2026-12-15T00:00:00+00:00",
+   "lastmod": "2026-12-15T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
    "prog": null,
    "bulk_pub": false,
-   "bulk_mod": false
+   "bulk_mod": false,
+   "pub": null,
+   "mod": null,
+   "fp": "9612f03ed8fd9c07",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "kind": "unknown",
+   "event": "2026-12-15T00:00:00+00:00"
   },
   "coresite.com/data-center-locations/los-angeles": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/los-angeles",
-   "title": "Los angeles",
+   "title": "Colocation Data Centers in Los Angeles - CoreSite",
    "date": "2026-12-09T00:00:00+00:00",
    "lastmod": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -48996,7 +49070,7 @@
    "pub": null,
    "mod": null,
    "fp": "90b09950dee029a7",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-09T00:00:00+00:00"
   },
@@ -49922,7 +49996,7 @@
   "coresite.com/data-center-locations/orlando": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/orlando",
-   "title": "Orlando",
+   "title": "Orlando Colocation Data Centers - CoreSite",
    "date": "2026-12-10T00:00:00+00:00",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -49934,7 +50008,7 @@
    "pub": null,
    "mod": null,
    "fp": "928f9956f31dfc1b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -50480,7 +50554,7 @@
    "pub": "2026-09-24T15:00:03+00:00",
    "mod": "2026-09-24T15:00:03+00:00",
    "fp": "bb858c306db68be1",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-24T15:00:03+00:00",
    "bulk_pub": false,
@@ -50923,7 +50997,7 @@
    "pub": null,
    "mod": null,
    "fp": "00c3e835216ddadb",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-18T00:00:00+00:00"
   },
@@ -51153,7 +51227,7 @@
   "coresite.com/data-center-locations/new-york": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/new-york",
-   "title": "New york",
+   "title": "Colocation Data Centers in New York City, NY - CoreSite",
    "date": "2026-12-10T00:00:00+00:00",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -51165,7 +51239,7 @@
    "pub": null,
    "mod": null,
    "fp": "37e183ef81f019dd",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -51729,7 +51803,7 @@
    "pub": "2026-08-20T15:00:04+00:00",
    "mod": "2026-11-25T16:18:52+00:00",
    "fp": "cae3a45567f886cb",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-25T16:18:52+00:00"
   },
@@ -51768,7 +51842,7 @@
    "pub": null,
    "mod": null,
    "fp": "8e0d99188ad5eef8",
-   "dates_checked": "2026-10-26T13:09:43+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-10T00:00:00+00:00"
   },
@@ -51818,7 +51892,7 @@
   "coresite.com/data-center-locations/miami": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/miami",
-   "title": "Miami",
+   "title": "Miami Colocation Data Centers - CoreSite",
    "date": "2026-12-10T00:00:00+00:00",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -51830,7 +51904,7 @@
    "pub": null,
    "mod": null,
    "fp": "f1a8f32b37ee28f0",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -52358,7 +52432,7 @@
   "coresite.com/data-center/de3-denver-co": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center/de3-denver-co",
-   "title": "De3 denver co",
+   "title": "CoreSite DE3 - Denver Data Center",
    "date": "2026-12-09T00:00:00+00:00",
    "lastmod": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -52370,7 +52444,7 @@
    "pub": null,
    "mod": null,
    "fp": "21f7aab12a55cd71",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-09T00:00:00+00:00"
   },
@@ -52617,7 +52691,7 @@
   "coresite.com/data-centers/locations": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-centers/locations",
-   "title": "Locations",
+   "title": "CoreSite Data Center Locations",
    "date": "2026-12-09T00:00:00+00:00",
    "lastmod": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -52629,7 +52703,7 @@
    "pub": null,
    "mod": null,
    "fp": "169e20b20a2f3231",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-09T00:00:00+00:00"
   },
@@ -53149,7 +53223,7 @@
    "pub": "2026-06-11T15:00:01+00:00",
    "mod": "2026-11-25T16:15:30+00:00",
    "fp": "27e73bf9fba81a30",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-25T16:15:30+00:00"
   },
@@ -54172,7 +54246,7 @@
    "pub": null,
    "mod": "2026-09-23T21:19:06+00:00",
    "fp": "4f336db3403dd5ba",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-23T21:19:06+00:00",
    "bulk_pub": false,
@@ -54291,7 +54365,7 @@
   "coresite.com/data-center-locations/chicago": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/chicago",
-   "title": "Chicago",
+   "title": "Chicago Colocation Data Centers - CoreSite",
    "date": "2026-12-09T00:00:00+00:00",
    "lastmod": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -54303,7 +54377,7 @@
    "pub": null,
    "mod": null,
    "fp": "3f88a6bbc50cddb0",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-09T00:00:00+00:00"
   },
@@ -55451,7 +55525,7 @@
   "coresite.com/data-center-locations/boston": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/boston",
-   "title": "Boston",
+   "title": "Boston Colocation Data Centers - CoreSite",
    "date": "2026-12-09T00:00:00+00:00",
    "lastmod": "2026-12-09T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -55463,7 +55537,7 @@
    "pub": null,
    "mod": null,
    "fp": "cea5f94fa5e49ead",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-09T00:00:00+00:00"
   },
@@ -57616,7 +57690,7 @@
    "pub": "2026-08-06T15:00:01+00:00",
    "mod": "2026-11-25T16:11:57+00:00",
    "fp": "56de60ba6297581a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-25T16:11:57+00:00"
   },
@@ -57635,7 +57709,7 @@
    "pub": "2026-07-09T15:00:02+00:00",
    "mod": "2026-11-25T16:19:42+00:00",
    "fp": "4d0af42c2b47cc93",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "updated",
    "event": "2026-11-25T16:19:42+00:00"
   },
@@ -58314,7 +58388,7 @@
    "pub": null,
    "mod": null,
    "fp": "685f4b4bcaa42a40",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-11-11T00:00:00+00:00"
   },
@@ -59152,7 +59226,7 @@
   "coresite.com/data-center-locations/washington-dc": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/washington-dc",
-   "title": "Washington dc",
+   "title": "Colocation Data Centers in Washington D.C. - CoreSite",
    "date": "2026-12-10T00:00:00+00:00",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -59164,7 +59238,7 @@
    "pub": null,
    "mod": null,
    "fp": "456433cc598a79e9",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -59259,7 +59333,7 @@
    "pub": null,
    "mod": "2026-09-23T19:31:48+00:00",
    "fp": "bd623ae324f0a292",
-   "dates_checked": "2026-11-02T16:02:33+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-23T19:31:48+00:00",
    "bulk_pub": false,
@@ -59330,7 +59404,7 @@
    "pub": null,
    "mod": "2026-09-23T18:58:21+00:00",
    "fp": "be6e73774b17b588",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-09-23T18:58:21+00:00",
    "bulk_pub": false,
@@ -59432,7 +59506,7 @@
   "coresite.com/data-center-locations/northern-virginia": {
    "site": "CoreSite",
    "url": "https://www.coresite.com/data-center-locations/northern-virginia",
-   "title": "Northern virginia",
+   "title": "Northern Virginia Data Centers - CoreSite",
    "date": "2026-12-10T00:00:00+00:00",
    "lastmod": "2026-12-10T00:00:00+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
@@ -59444,7 +59518,7 @@
    "pub": null,
    "mod": null,
    "fp": "92cf863f786b871b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-12-10T00:00:00+00:00"
   },
@@ -59729,7 +59803,7 @@
    "url": "https://expedient.com/knowledgebase/resources/careworks-tech/",
    "title": "Careworks tech",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59751,7 +59825,7 @@
    "url": "https://expedient.com/knowledgebase/resources/elite-services-inc/",
    "title": "Elite services inc",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59762,7 +59836,7 @@
    "url": "https://expedient.com/knowledgebase/resources/first-insight/",
    "title": "First insight",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59773,7 +59847,7 @@
    "url": "https://expedient.com/knowledgebase/resources/interactiveblue/",
    "title": "Interactiveblue",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59784,7 +59858,7 @@
    "url": "https://expedient.com/knowledgebase/resources/irth-solutions-llc/",
    "title": "Irth solutions llc",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59808,7 +59882,7 @@
    "url": "https://expedient.com/knowledgebase/resources/nonni-s-foods/",
    "title": "Nonni s foods",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59819,7 +59893,7 @@
    "url": "https://expedient.com/knowledgebase/resources/orchard-software/",
    "title": "Orchard software",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59830,7 +59904,7 @@
    "url": "https://expedient.com/knowledgebase/resources/shapiro/",
    "title": "Shapiro",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59841,7 +59915,7 @@
    "url": "https://expedient.com/knowledgebase/resources/softlinx-inc/",
    "title": "Softlinx inc",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -59863,7 +59937,7 @@
    "url": "https://expedient.com/knowledgebase/resources/ultimate-home-services/",
    "title": "Ultimate home services",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69251,7 +69325,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/bridge-fit-check/",
    "title": "Bridge fit check",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69262,7 +69336,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/cloud-build-vs-buy-calculator/",
    "title": "Cloud build vs buy calculator",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69284,7 +69358,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/cost-of-downtime-calculator/",
    "title": "Cost of downtime calculator",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69295,7 +69369,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/data-center-build-vs-buy-calculator/",
    "title": "Data center build vs buy calculator",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69306,7 +69380,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/disk-based-backup-calculator/",
    "title": "Disk based backup calculator",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69317,7 +69391,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/disk-raid-and-iops-calculator/",
    "title": "Disk raid and iops calculator",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69328,7 +69402,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/vmware-vs-nutanix-pricing/",
    "title": "Vmware vs nutanix pricing",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -69339,7 +69413,7 @@
    "url": "https://expedient.com/knowledgebase/tools-and-calculators/file-transfer-time-calculator/",
    "title": "File transfer time calculator",
    "date": "2026-10-19T18:51:59+00:00",
-   "lastmod": "2026-12-07T21:45:01+00:00",
+   "lastmod": "2026-12-17T21:04:19+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
@@ -78272,7 +78346,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/2": {
    "site": "Expedient",
@@ -78283,7 +78358,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/3": {
    "site": "Expedient",
@@ -78294,7 +78370,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/4": {
    "site": "Expedient",
@@ -78305,7 +78382,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/5": {
    "site": "Expedient",
@@ -78316,7 +78394,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/6": {
    "site": "Expedient",
@@ -78327,7 +78406,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/7": {
    "site": "Expedient",
@@ -78338,7 +78418,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/8": {
    "site": "Expedient",
@@ -78349,7 +78430,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/9": {
    "site": "Expedient",
@@ -78360,7 +78442,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/10": {
    "site": "Expedient",
@@ -78371,7 +78454,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/11": {
    "site": "Expedient",
@@ -78382,7 +78466,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/12": {
    "site": "Expedient",
@@ -78393,7 +78478,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/13": {
    "site": "Expedient",
@@ -78404,7 +78490,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/14": {
    "site": "Expedient",
@@ -78415,7 +78502,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/15": {
    "site": "Expedient",
@@ -78426,7 +78514,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/16": {
    "site": "Expedient",
@@ -78437,7 +78526,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/17": {
    "site": "Expedient",
@@ -78448,7 +78538,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/18": {
    "site": "Expedient",
@@ -78459,7 +78550,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/19": {
    "site": "Expedient",
@@ -78470,7 +78562,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/20": {
    "site": "Expedient",
@@ -78481,7 +78574,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/videos/21": {
    "site": "Expedient",
@@ -78492,7 +78586,8 @@
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": null,
    "baseline": true,
-   "prog": "knowledgebase"
+   "prog": "knowledgebase",
+   "missing_since": "2026-12-21T15:32:13+00:00"
   },
   "expedient.com/knowledgebase/resources/white-papers": {
    "site": "Expedient",
@@ -80314,7 +80409,7 @@
    "url": "https://expedient.com/aqueduct.html",
    "title": "Aqueduct",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:36+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": true,
@@ -80329,7 +80424,7 @@
    "pub": null,
    "mod": null,
    "fp": "da39a3ee5e6b4b0d",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80340,7 +80435,7 @@
    "url": "https://expedient.com/company/helper.html",
    "title": "Helper",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:36+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80355,7 +80450,7 @@
    "pub": null,
    "mod": null,
    "fp": "912c98585aa779a9",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80366,7 +80461,7 @@
    "url": "https://expedient.com/exp_pardot-landing/",
    "title": "Contact V17",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:36+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80381,7 +80476,7 @@
    "pub": null,
    "mod": null,
    "fp": "7fe094a670023d6b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80392,7 +80487,7 @@
    "url": "https://expedient.com/expedient-rebill-resell-client-master_tc.html",
    "title": "Expedient Rebill Resell Client Master T&C - 9.19.2024",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:36+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80407,7 +80502,7 @@
    "pub": null,
    "mod": null,
    "fp": "8b517aa22d0ac68b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80418,7 +80513,7 @@
    "url": "https://expedient.com/google9c544a3a3580a196.html",
    "title": "Google9c544a3a3580a196",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:36+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80433,7 +80528,7 @@
    "pub": null,
    "mod": null,
    "fp": "66a20f24bc17c607",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80444,7 +80539,7 @@
    "url": "https://expedient.com/helper.html",
    "title": "Helper",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:36+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80459,7 +80554,7 @@
    "pub": null,
    "mod": null,
    "fp": "912c98585aa779a9",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80470,7 +80565,7 @@
    "url": "https://expedient.com/np/",
    "title": "Random Name Picker for Lucky Draw",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:37+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80485,7 +80580,7 @@
    "pub": null,
    "mod": null,
    "fp": "145efa4f9c7b2512",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80496,7 +80591,7 @@
    "url": "https://expedient.com/qg/",
    "title": "CodePen - EXP-Calc-Pardot",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:37+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80511,7 +80606,7 @@
    "pub": null,
    "mod": null,
    "fp": "6124ecaf6f0b5b5c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80522,7 +80617,7 @@
    "url": "https://expedient.com/savvior.html",
    "title": "Savvior",
    "date": "2026-10-19T18:51:27+00:00",
-   "lastmod": "2026-12-07T21:44:26+00:00",
+   "lastmod": "2026-12-17T21:03:37+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": true,
@@ -80537,7 +80632,7 @@
    "pub": null,
    "mod": null,
    "fp": "da39a3ee5e6b4b0d",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:27+00:00",
    "bulk_pub": false,
@@ -80548,7 +80643,7 @@
    "url": "https://expedient.com/uploads/IconSearch.html",
    "title": "Icon Search",
    "date": "2026-10-19T18:51:29+00:00",
-   "lastmod": "2026-12-07T21:44:28+00:00",
+   "lastmod": "2026-12-17T21:03:38+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80563,7 +80658,7 @@
    "pub": null,
    "mod": null,
    "fp": "169fc87bca4d14bb",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:29+00:00",
    "bulk_pub": false,
@@ -80574,7 +80669,7 @@
    "url": "https://expedient.com/vmware-test-drive-legacy/",
    "title": "Expedient | Test the performanceof the enterprise cloud",
    "date": "2026-10-19T18:51:31+00:00",
-   "lastmod": "2026-12-07T21:44:29+00:00",
+   "lastmod": "2026-12-17T21:03:41+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": true,
@@ -80589,7 +80684,7 @@
    "pub": null,
    "mod": null,
    "fp": "ca8eb1c02ba25d11",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:31+00:00",
    "bulk_pub": false,
@@ -80600,7 +80695,7 @@
    "url": "https://expedient.com/vmware-test-drive-legacy/pages/success.html",
    "title": "Expedient | Thank You",
    "date": "2026-10-19T18:51:31+00:00",
-   "lastmod": "2026-12-07T21:44:29+00:00",
+   "lastmod": "2026-12-17T21:03:41+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": false,
@@ -80615,7 +80710,7 @@
    "pub": null,
    "mod": null,
    "fp": "da39a3ee5e6b4b0d",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:31+00:00",
    "bulk_pub": false,
@@ -80626,7 +80721,7 @@
    "url": "https://expedient.com/vrtours/cmh3/",
    "title": "CMH3_MappedTourInfo",
    "date": "2026-10-19T18:51:31+00:00",
-   "lastmod": "2026-12-07T21:44:29+00:00",
+   "lastmod": "2026-12-17T21:03:41+00:00",
    "first_seen": "2026-10-20T00:50:15+00:00",
    "cls": {
     "is_content": true,
@@ -80641,7 +80736,7 @@
    "pub": null,
    "mod": null,
    "fp": "fd2e0681943c1b25",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "kind": "unknown",
    "event": "2026-10-19T18:51:31+00:00",
    "bulk_pub": false,
@@ -80714,7 +80809,7 @@
    "pub": "2026-10-22T16:47:27+00:00",
    "mod": "2026-10-22T16:47:51+00:00",
    "fp": "9fe9730a8f0dd9be",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -293854,7 +293949,7 @@
    "pub": "2026-10-26T00:00:00+00:00",
    "mod": null,
    "fp": "2d5799d13a4d33e1",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -296296,7 +296391,7 @@
    "pub": null,
    "mod": null,
    "fp": "72f42511e44b5e31",
-   "dates_checked": "2026-11-09T16:28:00+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -296400,7 +296495,7 @@
    "pub": null,
    "mod": null,
    "fp": "2fd428e41d0fdc12",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -296752,12 +296847,12 @@
    },
    "baseline": false,
    "kind": "updated",
-   "event": "2026-11-30T19:20:49+00:00",
+   "event": "2026-12-21T15:32:13+00:00",
    "prog": null,
    "pub": "2026-11-12T00:00:00+00:00",
    "mod": null,
-   "fp": "3aea704636f8af6d",
-   "dates_checked": "2026-11-30T19:20:49+00:00",
+   "fp": "58e864e3ca71d889",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "fp_verified": true
@@ -296953,7 +297048,7 @@
    "pub": null,
    "mod": null,
    "fp": "f3d6f30a817d2a54",
-   "dates_checked": "2026-11-23T18:16:55+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -296979,7 +297074,7 @@
    "pub": null,
    "mod": null,
    "fp": "4cbf2bff8247355c",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297005,7 +297100,7 @@
    "pub": null,
    "mod": null,
    "fp": "f643d608a59d7dc8",
-   "dates_checked": "2026-11-16T15:53:01+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297194,7 +297289,7 @@
    "pub": "2026-11-19T21:49:59+00:00",
    "mod": "2026-11-25T14:58:37+00:00",
    "fp": "eeb01b151a44621e",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false,
    "read_error": "timed out"
@@ -297214,7 +297309,7 @@
    "pub": "2026-11-23T00:00:00+00:00",
    "mod": null,
    "fp": "e6d6625b727bccc3",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297233,7 +297328,7 @@
    "pub": "2026-11-09T00:00:00+00:00",
    "mod": null,
    "fp": "eeb02666f50e524c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297252,7 +297347,7 @@
    "pub": "2026-11-10T00:00:00+00:00",
    "mod": null,
    "fp": "d154045e264de909",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297271,7 +297366,7 @@
    "pub": "2026-11-18T00:00:00+00:00",
    "mod": null,
    "fp": "22e6483778d96050",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297290,7 +297385,7 @@
    "pub": "2026-11-18T00:00:00+00:00",
    "mod": null,
    "fp": "cb8b30a15c7e55dd",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297308,8 +297403,8 @@
    "prog": null,
    "pub": "2026-11-11T00:00:00+00:00",
    "mod": null,
-   "fp": "74144a5073366dd4",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "24acdf3652c54736",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297328,7 +297423,7 @@
    "pub": "2026-11-18T00:00:00+00:00",
    "mod": null,
    "fp": "04c45addaf463804",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297347,7 +297442,7 @@
    "pub": "2026-11-16T00:00:00+00:00",
    "mod": null,
    "fp": "b28c9fe5f4e18626",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297379,7 +297474,7 @@
    "pub": "2026-11-18T00:00:00+00:00",
    "mod": null,
    "fp": "e6404cb35aada9e6",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297397,8 +297492,8 @@
    "prog": null,
    "pub": "2026-11-17T00:00:00+00:00",
    "mod": null,
-   "fp": "ab3fc677659a8d5a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "5b7349d9d661d8dd",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297417,7 +297512,7 @@
    "pub": "2026-11-16T00:00:00+00:00",
    "mod": null,
    "fp": "2e0e201d70b3388b",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297462,7 +297557,7 @@
    "pub": "2026-11-20T00:00:00+00:00",
    "mod": null,
    "fp": "96da03aa41b74f02",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297480,8 +297575,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "9ef9e218a3ce5a0d",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "f3caac5554fba1ce",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297499,8 +297594,8 @@
    "prog": null,
    "pub": "2026-11-13T00:00:00+00:00",
    "mod": null,
-   "fp": "bb07ff14d2070265",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "ea5bbf490b40f424",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297518,8 +297613,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "4dab166e36b0d227",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "63ee78d022e3fd89",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297538,7 +297633,7 @@
    "pub": null,
    "mod": null,
    "fp": "7e59a900fcb884ab",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297557,7 +297652,7 @@
    "pub": null,
    "mod": null,
    "fp": "1a3b50021033d937",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297576,7 +297671,7 @@
    "pub": "2026-11-19T16:00:02+00:00",
    "mod": "2026-11-20T17:41:01+00:00",
    "fp": "1cc620eb324ae064",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297594,8 +297689,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "659b267aac59098f",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "c967826b75b221fa",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297613,8 +297708,8 @@
    "prog": null,
    "pub": null,
    "mod": null,
-   "fp": "d3b4569f41299eb2",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "fp": "d608ff0622a4d740",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297633,7 +297728,7 @@
    "pub": "2026-11-24T21:38:14+00:00",
    "mod": "2026-11-30T16:33:46+00:00",
    "fp": "baea7a38f49f9603",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297652,7 +297747,7 @@
    "pub": "2026-12-01T17:14:46+00:00",
    "mod": "2026-12-03T21:19:18+00:00",
    "fp": "7acbd0b4747d529c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297671,7 +297766,7 @@
    "pub": "2026-12-01T00:00:00+00:00",
    "mod": null,
    "fp": "f6ed2f2d2c8f1886",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297729,7 +297824,7 @@
    "pub": "2026-12-03T00:00:00+00:00",
    "mod": null,
    "fp": "702cbf8bb93528c4",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297748,7 +297843,7 @@
    "pub": null,
    "mod": null,
    "fp": "ad7a2499afc8e9ee",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297767,7 +297862,7 @@
    "pub": "2026-12-03T16:00:03+00:00",
    "mod": "2026-12-03T16:00:03+00:00",
    "fp": "8bc232c8dc557c0d",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297786,7 +297881,7 @@
    "pub": "2026-12-11T13:50:49+00:00",
    "mod": "2026-12-11T14:07:38+00:00",
    "fp": "bbd4dd9da7cab650",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297805,7 +297900,7 @@
    "pub": "2026-12-09T14:20:39+00:00",
    "mod": "2026-12-09T15:12:45+00:00",
    "fp": "b6d91f266f09d03a",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297824,7 +297919,7 @@
    "pub": "2026-12-07T00:00:00+00:00",
    "mod": null,
    "fp": "112e16568cd67831",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297869,7 +297964,7 @@
    "pub": "2026-12-14T00:00:00+00:00",
    "mod": null,
    "fp": "763622047837a32c",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
   },
@@ -297914,19 +298009,362 @@
    "pub": null,
    "mod": null,
    "fp": "be24db7fed499abb",
-   "dates_checked": "2026-12-15T01:55:17+00:00",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
    "bulk_pub": false,
    "bulk_mod": false
+  },
+  "tierpoint.com/podcast/ep-56-the-real-cost-of-ai-tokens-with-philip-glebow": {
+   "site": "TierPoint",
+   "url": "https://www.tierpoint.com/podcast/ep-56-the-real-cost-of-ai-tokens-with-philip-glebow/",
+   "title": "Ep. 56 The Real Cost of AI Tokens with Philip Glebow | TierPoint, LLC",
+   "date": "2026-12-17T14:56:15+00:00",
+   "lastmod": "2026-12-17T14:56:15+00:00",
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": null,
+   "pub": "2026-12-15T20:44:23+00:00",
+   "mod": "2026-12-17T14:56:15+00:00",
+   "fp": "ce8188027f2a4017",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "coresite.com/blog/whats-ahead-for-data-centers-and-enterprise-customers-five-predictions-for-2027": {
+   "site": "CoreSite",
+   "url": "https://www.coresite.com/blog/whats-ahead-for-data-centers-and-enterprise-customers-five-predictions-for-2027",
+   "title": "What’s Ahead for Data Centers and Enterprise Customers: Five Predictions for 2027",
+   "date": "2026-12-17T00:00:00+00:00",
+   "lastmod": "2026-12-17T00:00:00+00:00",
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": null,
+   "pub": "2026-12-17T16:00:02+00:00",
+   "mod": "2026-12-17T16:00:02+00:00",
+   "fp": "60d8cd6c20941840",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "expedient.com/events/2027-01-26-expedient-2026-wrapped": {
+   "site": "Expedient",
+   "url": "https://expedient.com/events/2027-01-26-expedient-2026-wrapped/",
+   "title": "Expedient 2026 Wrapped: The Year in What You Asked Us | Expedient Webinar - Expedient",
+   "date": "2026-12-17T13:00:00+00:00",
+   "lastmod": "2026-12-17T13:00:00+00:00",
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": null,
+   "pub": "2026-12-17T13:00:00+00:00",
+   "mod": null,
+   "fp": "69d79f690053fe4e",
+   "dates_checked": "2026-12-21T15:32:13+00:00",
+   "bulk_pub": false,
+   "bulk_mod": false
+  },
+  "expedient.com/knowledgebase/resources/webinars": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/",
+   "title": "Webinars",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/2": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/2/",
+   "title": "2",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/3": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/3/",
+   "title": "3",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/4": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/4/",
+   "title": "4",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/5": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/5/",
+   "title": "5",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/6": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/6/",
+   "title": "6",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/7": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/7/",
+   "title": "7",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/8": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/8/",
+   "title": "8",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/9": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/9/",
+   "title": "9",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/10": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/10/",
+   "title": "10",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/11": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/11/",
+   "title": "11",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/12": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/12/",
+   "title": "12",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/13": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/13/",
+   "title": "13",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/14": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/14/",
+   "title": "14",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/15": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/15/",
+   "title": "15",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/16": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/16/",
+   "title": "16",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/17": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/17/",
+   "title": "17",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/18": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/18/",
+   "title": "18",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/19": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/19/",
+   "title": "19",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/20": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/20/",
+   "title": "20",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/knowledgebase/resources/webinars/21": {
+   "site": "Expedient",
+   "url": "https://expedient.com/knowledgebase/resources/webinars/21/",
+   "title": "21",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "knowledgebase"
+  },
+  "expedient.com/collection/events/20": {
+   "site": "Expedient",
+   "url": "https://expedient.com/collection/events/20/",
+   "title": "20",
+   "date": "2026-12-21T15:32:13+00:00",
+   "lastmod": null,
+   "first_seen": "2026-12-21T15:32:13+00:00",
+   "cls": null,
+   "baseline": false,
+   "kind": "new",
+   "event": "2026-12-21T15:32:13+00:00",
+   "prog": "collection"
   }
  },
  "sites": {
   "TierPoint": {
    "initialized": true,
-   "count": 782
+   "count": 783
   },
   "Digital Realty": {
    "initialized": true,
-   "count": 1813
+   "count": 1808
   },
   "Flexential": {
    "initialized": true,
@@ -297938,11 +298376,11 @@
   },
   "CoreSite": {
    "initialized": true,
-   "count": 768
+   "count": 769
   },
   "Expedient": {
    "initialized": true,
-   "count": 1790
+   "count": 1792
   }
  },
  "repo": "nico497/TierPoint",
